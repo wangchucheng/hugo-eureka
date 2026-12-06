@@ -1,4 +1,5 @@
-baseURL: /
+# Replace with your site's URL before building for production.
+baseURL: https://example.org/
 title: Eureka Demo
 
 # Uncomment when not installing with Hugo Modules
